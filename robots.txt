@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /share-source.html
+
+Sitemap: https://aiandpurpose.org/sitemap.xml

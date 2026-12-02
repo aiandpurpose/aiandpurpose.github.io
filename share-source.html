@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Source for share.png, the picture shown when the site's link is pasted into Slack, iMessage, LinkedIn, and similar. Not a page of the site. To remake the picture, screenshot this file at 1200 by 630 at double resolution (2400 by 1260 pixels), which keeps the small logo text sharp. Add ?bg=black to the address for the black version. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F3ECDC;--ink:#111111;--blue:#1C3FC4;--yellow:#F6BC1C;--red:#E23D28;--bg:var(--cream);--fg:var(--ink);--strip:var(--ink);--rule:var(--ink)}
+.black{--bg:var(--ink);--fg:var(--cream);--strip:var(--ink);--rule:#5a5a5a}
+*{box-sizing:border-box}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--strip);font-family:'Red Hat Display',sans-serif}
+.g{display:grid;grid-template-rows:514px 116px;width:1200px;height:630px}
+.m{position:relative;background:var(--bg);color:var(--fg);padding:50px 60px 46px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.id{display:flex;align-items:center;gap:30px;margin-top:14px}
+.id img{height:236px;width:auto;display:block;margin:-6px 0 0 -18px}
+h1{margin:0;font-weight:700;font-size:110px;line-height:.94;letter-spacing:-.05em}
+.q{margin:0;padding-top:32px;border-top:3px solid var(--rule);font-weight:600;font-size:50px;line-height:1.14;letter-spacing:-.035em}
+.q span{background:var(--red);color:#fff;padding:0 12px 5px;display:inline-block;white-space:nowrap}
+.foot{background:var(--strip);color:var(--cream);display:flex;align-items:center;justify-content:space-between;padding:0 60px}
+.black .foot{border-top:3px solid var(--rule)}
+.foot .l{display:flex;align-items:center;gap:38px}
+.foot img{display:block;filter:brightness(0) invert(1)}
+.foot .st{height:46px}.foot .hai{height:62px}
+.foot b{font-weight:700;font-size:36px;letter-spacing:-.02em;color:var(--yellow)}
+</style>
+</head>
+<body>
+<div class="g">
+  <div class="m">
+    <div class="id"><img id="mark" src="assets/mark-black.svg" alt=""><h1>AI and Human<br>Purpose Initiative</h1></div>
+    <p class="q">What should AI be in service of, and <span>who decides?</span></p>
+  </div>
+  <div class="foot"><div class="l"><img class="st" src="assets/logos/stanford.svg" alt=""><img class="hai" src="assets/logos/stanford-hai.svg" alt=""></div><b>aiandpurpose.org</b></div>
+</div>
+<script>
+if(/[?&]bg=black/.test(location.search)){document.documentElement.classList.add('black');document.getElementById('mark').src='assets/mark-white.svg'}
+</script>
+</body>
+</html>

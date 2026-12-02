@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI and Human Purpose Initiative · Stanford HAI</title>
+<meta name="description" content="The AI and Human Purpose Initiative is a cross-disciplinary research group within Stanford HAI. We study how people keep the ability to find their own paths as AI takes on more of what they do.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/avatar-white-on-black.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://aiandpurpose.org/">
+<meta property="og:url" content="https://aiandpurpose.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI and Human Purpose Initiative">
+<meta property="og:title" content="AI and Human Purpose Initiative">
+<meta property="og:description" content="The AI and Human Purpose Initiative is a cross-disciplinary research group within Stanford HAI. We study how people keep the ability to find their own paths as AI takes on more of what they do.">
+<meta property="og:image" content="https://aiandpurpose.org/share.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="AI and Human Purpose Initiative. What should AI be in service of, and who decides? With the Stanford and Stanford HAI logos.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ResearchOrganization","name":"AI and Human Purpose Initiative","alternateName":"AI and Human Purpose","url":"https://aiandpurpose.org/","logo":"https://aiandpurpose.org/icon-512.png","description":"The AI and Human Purpose Initiative is a cross-disciplinary research group within Stanford HAI. We study how people keep the ability to find their own paths as AI takes on more of what they do.","sameAs":["https://luma.com/aiandpurpose"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@400;500&family=Source+Sans+3:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F3ECDC;--ink:#111111;--blue:#1C3FC4;--yellow:#F6BC1C;--red:#E23D28;--pad:clamp(18px,3.4vw,48px);--head:56px;--band:48px;--n:4;--mono:'Red Hat Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.45 'Red Hat Display',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+.mono{font:500 12.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+
+header{position:sticky;top:0;z-index:30;height:var(--head);background:var(--ink);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:0 var(--pad)}
+header a{text-decoration:none}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:18px;letter-spacing:-.012em}
+.brand .mark{height:30px;width:auto}
+/* the logo mark: one corner shape sits square, the other is turned 13 degrees */
+.mark{display:block;fill:currentColor}
+.mark .turn{transform:translate(134.5px,-179.3px) rotate(13deg)}
+.mark.arrive .turn{animation:arrive 1.5s cubic-bezier(.3,.7,.2,1) .35s both}
+@keyframes arrive{from{transform:translate(112px,-142px) rotate(0deg)}to{transform:translate(134.5px,-179.3px) rotate(13deg)}}
+header .cta{background:var(--yellow);color:var(--ink);padding:8px 14px;font-weight:600;font-size:15px}
+
+/* hero: a poster grid where every tile carries content */
+.hero{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,minmax(116px,1fr));gap:4px;background:var(--ink);min-height:max(500px,min(calc(100vh - var(--head) - var(--n)*var(--band)),780px))}
+.tile{position:relative;overflow:hidden;padding:clamp(12px,1.5vw,22px);display:flex;flex-direction:column;justify-content:space-between;gap:12px;text-decoration:none;background:var(--cream);color:var(--ink);min-width:0}
+a.tile:hover .more{text-decoration:underline;text-underline-offset:3px}
+.tq{grid-column:1/5;grid-row:1/4;justify-content:space-between;gap:clamp(10px,1.8vh,22px);padding:clamp(14px,2.4vh,28px) var(--pad) clamp(14px,2.6vh,30px)}
+.tq .kick{display:flex;gap:6px 18px;flex-wrap:wrap;padding-right:clamp(70px,11vw,170px)}
+.tq .kick b{font-weight:500;background:var(--ink);color:var(--cream);padding:2px 7px}
+.tq h1{margin:0;font-weight:700;font-size:clamp(38px,min(6vw,10vh),96px);line-height:.96;letter-spacing:-.035em}
+.tq h1 span{display:inline-block;white-space:nowrap;background:var(--red);color:#fff;line-height:1;padding:.02em .13em .09em;margin:.06em 0 0 -.03em}
+.tq .foot{border-top:2px solid var(--ink);padding-top:clamp(9px,1.5vh,15px)}
+.tq p{margin:0;max-width:74ch;font-size:clamp(17px,min(1.5vw,2.7vh),22px);line-height:1.3;letter-spacing:-.005em}
+/* one of the logo's corner shapes, at the logo's angle, in the corner of the tile */
+.tq .corner{position:absolute;top:clamp(14px,2.6vh,28px);right:clamp(16px,2.4vw,36px);width:clamp(52px,8vw,124px);height:0;padding-top:clamp(52px,8vw,124px);background:var(--yellow);clip-path:polygon(0 0,100% 0,100% 100%,66.7% 100%,66.7% 33.3%,0 33.3%);transform:rotate(13deg)}
+.tp{grid-column:5/7;grid-row:1/3;background:var(--blue);color:var(--cream)}
+.tw{grid-column:5/7;grid-row:3/5;background:var(--yellow)}
+.tm{grid-column:1;grid-row:4;background:var(--ink);color:var(--cream);align-items:center;justify-content:center}
+.tm .mark{height:clamp(60px,min(6.6vw,10.5vh),96px);width:auto}
+.tf{grid-column:2/5;grid-row:4;background:var(--red);color:#fff;gap:6px}
+.tf .mid{font-size:clamp(20px,min(2.3vw,3.8vh),34px)}
+.tf.has-ev{flex-direction:row;justify-content:flex-start;padding:0;gap:0}
+.tf .ev-d{flex:0 0 auto;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:clamp(12px,1.5vw,22px);padding-right:clamp(14px,1.8vw,28px)}
+.tf .ev-d b{display:block;font-weight:700;font-size:clamp(34px,min(3.8vw,6.4vh),58px);line-height:.85;letter-spacing:-.05em;white-space:nowrap}
+.tf .ev-d small{display:block;margin-top:8px;font-size:10.5px;opacity:.92;white-space:nowrap}
+.tf .ev-b{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:clamp(12px,1.5vw,22px);border-left:1.5px solid rgba(255,255,255,.55)}
+.tf .ev-b .k{font-size:10.5px;opacity:.92}
+.tf .ev-b .ti{display:block;font-weight:600;font-size:clamp(15px,min(1.42vw,2.5vh),21px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+.tf .ev-b .sp{display:block;font-size:13px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tf .ev-b .sp b{font-weight:600}
+.tf .ev-p{position:absolute;top:0;right:0;height:100%;width:clamp(120px,24%,200px);object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.06);display:block}
+.tf.has-pic .ev-b{margin-right:clamp(120px,24%,200px)}
+a.tf:hover .ev-p{filter:none}
+@media (max-height:820px) and (min-width:761px){.tf .ev-b .sp{display:none}}
+@media (max-width:1100px) and (min-width:761px){.tf .ev-d small{display:none}}
+.num{font-weight:700;font-size:clamp(46px,min(6.4vw,11vh),104px);line-height:.78;letter-spacing:-.06em;display:block}
+.mid{font-weight:700;font-size:clamp(18px,min(2vw,3.3vh),30px);line-height:1.02;letter-spacing:-.03em;display:block}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+/* 30 people as 30 corner shapes from the logo, each turned 13 degrees further than the last */
+.tp,.tw{justify-content:flex-start;gap:clamp(10px,1.8vh,18px)}
+.tp .row,.tw .row{border-bottom:1.5px solid currentColor;padding-bottom:clamp(8px,1.4vh,14px)}
+.corners{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,1vh,12px) 11px;width:100%;margin:auto 0;max-height:100%}
+.legend{margin:0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:7px;background:var(--cream)}
+.legend i.advisor{background:var(--red)}.legend i.director{background:var(--ink)}.legend i.lead{background:var(--yellow)}
+.tw .latest{margin:auto 0;max-width:none;font-size:clamp(17px,min(1.75vw,3.2vh),27px);line-height:1.1;letter-spacing:-.025em}
+.corners i{display:block;height:0;padding-top:100%;min-width:0;background:var(--cream);clip-path:polygon(0 0,100% 0,100% 100%,66.7% 100%,66.7% 33.3%,0 33.3%);transform:rotate(calc(var(--k)*13deg)) scale(.82)}
+.corners i.lead{background:var(--yellow)}
+.corners i.advisor{background:var(--red)}
+.corners i.director{background:var(--ink)}
+.latest{margin:0;font-weight:700;font-size:clamp(15px,min(1.4vw,2.5vh),21px);line-height:1.14;letter-spacing:-.015em;max-width:28ch}
+.latest small{display:block;margin-bottom:7px}
+
+/* index bands: passed sections stack under the header, coming sections stack at the bottom of the window */
+.anchor{display:block;height:0;scroll-margin-top:calc(var(--head) + var(--i)*var(--band))}
+.band{position:sticky;top:calc(var(--head) + var(--i)*var(--band));bottom:calc((var(--n) - 1 - var(--i))*var(--band));z-index:20;height:var(--band);display:grid;grid-template-columns:minmax(56px,2fr) 6fr 4fr auto;gap:24px;align-items:center;padding:0 var(--pad);background:var(--c);color:var(--t);text-decoration:none;border-top:2px solid var(--ink)}
+[hidden]{display:none !important}
+/* five bands: slightly slimmer so the first screen still fits */
+@media (min-width:761px){.five{--band:42px}.five .band .n,.five .band .t{font-size:24px}.five .tq h1{font-size:clamp(38px,min(6vw,8.8vh),96px)}}
+/* Short windows (most laptops): slimmer bands and a tighter hero, so the hero's bottom row is not covered by the stacked bands. */
+@media (max-height:840px) and (min-width:761px){
+  :root,.five{--band:34px}
+  .band .n,.band .t,.five .band .n,.five .band .t{font-size:20px}
+  html .hero{grid-template-rows:repeat(4,minmax(98px,1fr));min-height:max(410px,min(calc(100vh - var(--head) - var(--n)*var(--band)),780px))}
+  .tile{padding:clamp(11px,1.2vw,16px);gap:8px}.tf.has-ev{padding:0;gap:0}
+  .tq{padding:14px var(--pad) 14px;gap:8px}
+  .tq h1,.five .tq h1{font-size:clamp(34px,min(6vw,7.6vh),96px)}
+  .tq p{font-size:clamp(15px,min(1.4vw,2.5vh),20px)}
+  .num{font-size:clamp(38px,min(6.4vw,8vh),104px)}
+  .tp,.tw{gap:10px}.tp .row,.tw .row{padding-bottom:8px}
+  .corners{grid-template-columns:repeat(14,minmax(0,1fr));gap:4px 8px}
+  .tp .legend{display:none}
+  .tf .ev-d,.tf .ev-b{padding:clamp(10px,1.2vw,15px);gap:5px}.tf .ev-d{padding-right:clamp(14px,1.8vw,26px)}
+  .tf .ev-d b{font-size:clamp(30px,min(3.6vw,5.6vh),52px)}
+  .tf .ev-b .ti{font-size:clamp(14px,min(1.35vw,2.3vh),19px);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .tf .ev-b .sp{display:none}
+  .tw .latest{font-size:clamp(15px,min(1.5vw,2.6vh),22px)}.latest small{margin-bottom:4px}
+}
+/* Very short windows: stop pinning the bands to the bottom of the screen; they follow the hero and still stick at the top while scrolling. */
+@media (max-height:660px) and (min-width:761px){.band{bottom:auto}html .hero{min-height:410px}}
+.band .n,.band .t{font-weight:600;font-size:27px;letter-spacing:-.035em;line-height:1}
+.band .arrow{font-size:22px;transition:transform .15s}
+.band:hover .arrow{transform:translateY(3px)}
+.band:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+section{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:clamp(44px,6vw,96px) var(--pad);background:var(--c);color:var(--t)}
+.side{grid-column:1/4;position:sticky;top:calc(var(--head) + (var(--i) + 1)*var(--band) + 24px);align-self:start}
+.side .big{display:block;font-weight:600;font-size:clamp(90px,15vw,250px);line-height:.78;letter-spacing:-.07em;margin-left:-.05em;color:var(--a)}
+.side p{margin:18px 0 0;font-size:17px;max-width:24ch}
+.main{grid-column:4/13;min-width:0}
+.rule{border-top:1.5px solid var(--t)}
+
+.w{display:grid;grid-template-columns:110px 1fr 28px;gap:20px;align-items:start;padding:22px 0;border-top:1.5px solid var(--t);text-decoration:none}
+.w:last-child{border-bottom:1.5px solid var(--t)}
+.w h3{margin:0 0 8px;font-weight:600;font-size:clamp(22px,2.5vw,36px);line-height:1.06;letter-spacing:-.03em}
+a.w{color:inherit}a.w:hover h3{color:var(--a)}
+.w p{margin:0;font-size:16px;opacity:.85}
+.w .mono b{display:block;color:var(--a);font-weight:500}
+.w .go{font-size:24px;line-height:1;transition:transform .12s}
+a.w:hover .go{transform:translate(4px,-4px);color:var(--a)}
+
+.people{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,3vw,52px);align-items:start;border-top:2px solid var(--ink);padding-top:16px}
+.adv{position:sticky;top:calc(var(--head) + (var(--i) + 1)*var(--band) + 16px);background:var(--cream);padding:18px;container-type:inline-size}
+.adv .top{display:grid;grid-template-columns:clamp(64px,30cqw,112px) minmax(0,1fr);gap:clamp(12px,4.5cqw,16px);align-items:end;margin:0 0 14px}
+.adv img,.adv .ph{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.06)}
+.adv .ph{background:var(--yellow);display:grid;place-items:center;filter:none}
+.adv .ph i{display:block;width:44%;height:0;padding-top:44%;background:var(--ink);clip-path:polygon(0 0,100% 0,100% 100%,66.7% 100%,66.7% 33.3%,0 33.3%);transform:rotate(calc(var(--k)*13deg))}
+.adv h3{margin:6px 0 0;overflow-wrap:break-word;font-weight:700;font-size:clamp(18px,min(2.1vw,8cqw),30px);line-height:1.02;letter-spacing:-.035em}
+.adv .pos{margin:0 0 10px;font-weight:600;font-size:16px;line-height:1.25}
+.adv .bio{margin:0 0 12px;font-size:15.5px;line-height:1.42}
+.adv .bio.todo u{display:block;height:9px;margin:0 0 8px;background:var(--ink);opacity:.16;text-decoration:none}
+.adv .bio.todo u:last-child{width:62%}
+.adv a{font-weight:600;text-underline-offset:3px;display:inline-block;margin-right:18px}
+.adv .pl{opacity:.6;font-size:11.5px}
+.from{margin-top:44px;border-top:1.5px solid var(--ink);padding-top:12px}
+.from .logos{display:flex;flex-wrap:wrap;align-items:center;gap:26px clamp(28px,4vw,56px);margin-top:22px}
+.from .logos + .mono{margin-top:34px;border-top:1px solid rgba(17,17,17,.3);padding-top:12px}
+.from img.o{filter:grayscale(1) contrast(1.2);mix-blend-mode:multiply}
+.from img{display:block;height:var(--h,30px);width:auto;filter:brightness(0)}
+.roll{margin:0;font-weight:600;font-size:clamp(24px,2.7vw,42px);line-height:1.1;letter-spacing:-.04em}
+.roll button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0 .06em;cursor:pointer;text-align:left}
+.roll button.lead,.roll button.advisor{background:var(--cream)}
+.roll button.advisor{background:var(--red);color:#fff}
+.roll button.director{background:var(--ink);color:var(--cream)}
+.roll button:hover,.roll button[aria-pressed=true]{background:var(--blue);color:#fff}
+.roll .sep{opacity:.35;font-weight:400;margin:0 .1em}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 20px}
+.key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;background:var(--cream);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.key i.a{background:var(--red)}.key i.d{background:var(--ink)}
+.d{break-inside:avoid;padding:9px 0;border-bottom:1px solid rgba(17,17,17,.3);font-size:15px;line-height:1.3}
+.d b{font-weight:600;display:block}
+.d b i{font-style:normal;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-left:6px;background:var(--ink);color:var(--yellow);padding:1px 5px}
+
+.s{display:grid;grid-template-columns:110px 1fr 1fr;gap:20px;align-items:baseline;padding:18px 0;border-top:1.5px solid var(--t)}
+.s:last-child{border-bottom:1.5px solid var(--t)}
+.s b{font-weight:600;font-size:clamp(20px,2.1vw,30px);letter-spacing:-.03em;line-height:1.08}
+.s span:last-child{font-size:16px}
+
+.lead-in{margin:0 0 28px;font-weight:600;font-size:clamp(24px,3vw,44px);line-height:1.08;letter-spacing:-.035em;max-width:24ch}
+.jf{max-width:760px;display:grid;gap:26px;margin-top:clamp(28px,3.5vw,44px);border-top:1.5px solid rgba(243,236,221,.45);padding-top:26px;position:relative}
+.jf .anchor-in{position:absolute;top:calc(-1*(var(--head) + var(--n)*var(--band) + 20px))}
+.jf fieldset{border:0;margin:0;padding:0;min-width:0}
+.jf legend,.jf label>.mono{display:block;padding:0;margin-bottom:10px;font-size:11px;opacity:.8}
+.jf .two{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
+.jf label{display:block;min-width:0}
+.jf input[type=text],.jf input[type=email],.jf textarea{width:100%;background:transparent;border:0;border-bottom:1.5px solid rgba(243,236,221,.6);border-radius:0;color:var(--cream);font:inherit;font-size:19px;padding:4px 0 10px;outline:0;resize:vertical}
+.jf textarea{border:1.5px solid rgba(243,236,221,.6);padding:12px 14px;line-height:1.4}
+.jf ::placeholder{color:rgba(243,236,221,.4)}
+.jf input:focus,.jf textarea:focus{border-color:var(--yellow)}
+.jf .bad{border-color:var(--red) !important}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:block;padding:10px 16px;border:1.5px solid rgba(243,236,221,.6);font-size:16px;font-weight:600}
+.chips input:checked+span{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.chips input:focus-visible+span{outline:2px solid var(--cream);outline-offset:2px}
+.chips label:hover span{border-color:var(--yellow)}
+.jf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.jf .send{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.jf .btn{border:0;cursor:pointer;font-family:inherit}
+.jf .send p{margin:0;font-size:11.5px;max-width:44ch;line-height:1.5}
+.lead-in.done{margin-top:clamp(28px,3.5vw,44px);border-top:1.5px solid rgba(243,236,221,.45);padding-top:26px;color:var(--yellow);max-width:26ch}
+.txt{max-width:52ch;margin:0 0 28px;font-size:19px}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:600;padding:15px 24px;font-size:17px}
+.btn:hover{background:var(--cream)}
+.ev{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;background:var(--yellow);color:var(--ink)}
+.ev .date{background:var(--red);color:#fff;padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.ev .date b{display:block;font-weight:700;font-size:clamp(64px,8vw,124px);line-height:.8;letter-spacing:-.06em;margin-top:10px}
+.ev .date .mo{font-weight:600;font-size:clamp(22px,2.4vw,34px);letter-spacing:-.03em;line-height:1}
+.ev .body{padding:clamp(16px,2vw,26px);min-width:0}
+.ev h3{margin:10px 0 14px;font-weight:700;font-size:clamp(24px,2.9vw,42px);line-height:1.02;letter-spacing:-.035em;max-width:22ch}
+.ev .sum{margin:0 0 20px;max-width:60ch;font-size:17px;line-height:1.42}
+.ev .meta{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1.5px solid var(--ink);margin:0 0 20px}
+.ev .meta i{display:none}
+.ev .meta div{padding:12px 0;border-bottom:1px solid rgba(17,17,17,.3);display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}
+.ev .meta .full{grid-column:1/-1}
+.ev .meta img{width:64px;height:64px;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.06);display:block}
+.ev .meta span{display:block;font-size:15.5px;line-height:1.3}
+.ev .meta span b{display:block;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.ev .meta small{display:block;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.ev .act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.ev .act a.go{display:inline-block;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:600;padding:14px 22px;font-size:17px}
+.ev .act a.go:hover{background:var(--red);color:#fff}
+.ev-sub{margin-top:34px;border-top:1.5px solid currentColor;padding-top:22px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.ev-sub p{margin:0;max-width:34em;font-size:17px;line-height:1.45}
+.ev-sub .btn{background:var(--blue);color:#fff}.ev-sub .btn:hover{background:var(--ink)}
+.ev-list{margin-top:34px;border-top:1.5px solid currentColor;padding-top:12px}
+.ev-list a{display:grid;grid-template-columns:minmax(110px,1fr) 4fr auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(17,17,17,.3);color:inherit;text-decoration:none}
+.ev-list a:first-of-type{margin-top:10px;border-top:1px solid rgba(17,17,17,.3)}
+.ev-list b{font-weight:600;font-size:clamp(18px,1.7vw,24px);letter-spacing:-.025em;line-height:1.12}
+.ev-list a:hover b{color:var(--red)}
+#ev-past a{opacity:.75}
+.tbc{border-bottom:1px dashed currentColor;cursor:help}
+footer{background:var(--ink);color:var(--cream);padding:34px var(--pad) 36px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid #444}
+footer img{display:block;height:92px;width:auto;margin:-10px 0 -10px -10px}
+footer div{display:grid;gap:6px;justify-items:end;text-align:right}
+footer .home{display:flex;align-items:center;gap:clamp(20px,3vw,40px);flex-wrap:wrap}
+footer .home .aff{height:34px;margin:0;filter:brightness(0) invert(1);opacity:.92}
+footer .home .aff.st{height:26px}
+footer .home i{display:block;width:1px;height:56px;background:#555}
+
+.tabs{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--ink);border-top:2px solid var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+.tabs a{background:var(--c);color:var(--t);height:var(--tabs);display:flex;flex-direction:column;justify-content:center;gap:3px;padding:0 12px;text-decoration:none;font-weight:600;font-size:16px;letter-spacing:-.02em;line-height:1;border-right:2px solid var(--ink)}
+.tabs a:last-child{border-right:0}
+.tabs a b{font:500 11px var(--mono);letter-spacing:.04em;opacity:.85}
+.tabs a.on{box-shadow:inset 0 6px 0 currentColor}
+
+@media (max-width:1100px){.hero{min-height:max(500px,min(calc(100vh - var(--head) - var(--n)*var(--band)),600px))}.band{grid-template-columns:minmax(56px,2fr) 5fr 5fr auto}}
+@media (max-width:760px){
+  :root{--head:50px;--band:44px;--tabs:58px}
+  body{padding-bottom:calc(var(--tabs) + env(safe-area-inset-bottom))}
+  .tabs{display:grid}
+  header .cta{padding:7px 12px}
+  .brand{font-size:16px;gap:9px}.brand .mark{height:26px}
+  .hero{grid-template-columns:1fr 1fr;grid-template-rows:none;min-height:0}
+  .tile{grid-column:1/-1;grid-row:auto;min-height:132px}
+  .tq{padding:20px var(--pad) 28px;gap:22px}.tq h1{font-size:clamp(40px,12.6vw,66px)}.tq h1 br.d{display:none}.tq .corner{top:16px}
+  .ev{grid-template-columns:1fr}.ev .date{gap:10px}.ev .date>div{display:flex;align-items:flex-end;gap:14px;flex-direction:row-reverse;justify-content:flex-end}.ev .date b{font-size:76px;margin:0}.ev .meta{grid-template-columns:1fr}.ev-list a{grid-template-columns:1fr auto;gap:4px 12px}.ev-list a .mono:first-child{grid-column:1/-1}
+  .tp{min-height:200px}.corners{gap:8px 10px}.legend{display:none}.tw .latest{font-size:17px}
+  .tm{display:none}.tf{grid-column:1/-1}.tf.has-ev{flex-direction:column}.tf .ev-d{padding:16px var(--pad) 14px;gap:16px}.tf.has-pic .ev-d{padding-right:120px;min-height:104px}.tf .ev-b,.tf.has-pic .ev-b{margin:0;border-left:0;border-top:1.5px solid rgba(255,255,255,.55);padding:14px var(--pad) 18px}.tf .ev-b .ti{font-size:19px}.tf .ev-b .sp{white-space:normal}.tf .ev-p{width:104px;height:104px}
+  .num{font-size:64px}.mid{font-size:21px}
+  /* one band at a time: each section's band sticks under the header and covers the one before it */
+  .band{top:var(--head);bottom:auto;z-index:calc(20 + var(--i));grid-template-columns:36px 1fr auto;gap:10px}
+  .band .n,.band .t{font-size:22px}.band .arrow{display:none}.band .c{font-size:11px}
+  .anchor{scroll-margin-top:var(--head)}
+  section{display:block;padding:28px var(--pad) 52px}
+  .side{position:static;display:flex;align-items:flex-end;gap:16px;margin-bottom:22px}.side .big{font-size:88px}.side p{margin:0 0 2px;font-size:16px}
+  .w{grid-template-columns:1fr 22px;gap:8px 12px;padding:18px 0}.w .mono{grid-column:1/-1}.w .mono b{display:inline;margin-right:8px}.w .mono br{display:none}
+  .w .mono{word-spacing:.2em}.w h3{font-size:23px}
+  .people{display:block}
+  .adv{top:auto;bottom:calc(var(--tabs) + env(safe-area-inset-bottom));margin:14px calc(-1*var(--pad)) 0;padding:10px var(--pad);border-top:2px solid var(--ink);max-height:48vh;overflow-y:auto;overscroll-behavior:contain}
+  .adv .top{grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;margin:0 0 6px}.adv img,.adv .ph{width:56px;height:56px}.adv h3{font-size:20px;margin-top:2px}
+  .adv .pos{font-size:14px;margin:0 0 4px}.adv .bio{font-size:14px;line-height:1.38;margin:0 0 6px}.adv .bio.todo{display:none}
+  .roll{font-size:27px;line-height:1.16}
+  .s{grid-template-columns:44px 1fr;gap:4px 12px}.s span:last-child{grid-column:2}
+  .lead-in{font-size:27px}.btn{display:block;text-align:center}.jf .two{grid-template-columns:1fr}
+  footer{flex-direction:column;align-items:flex-start;gap:22px}footer img{height:78px}footer .home i{display:none}footer .home{gap:18px 24px}footer div{justify-items:start;text-align:left}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mark.arrive .turn{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" aria-label="AI and Human Purpose Initiative, home"><svg class="mark" viewBox="-6 -186 439 492" aria-hidden="true"><path d="M0-30H100V200H300V300H0Z"/><path class="turn" d="M0 0H300V300H200V100H0Z"/></svg><span>AI and Human Purpose</span></a>
+  <a class="cta" href="#join">Join us</a>
+</header>
+
+<div class="hero">
+  <div class="tile tq">
+    <i class="corner" aria-hidden="true"></i>
+    <div class="kick mono"><b>A group within Stanford HAI</b></div>
+    <h1>What should AI <br class="d">be in service of, <br class="d">and <span>who decides?</span></h1>
+    <div class="foot"><p id="intro"></p></div>
+  </div>
+  <a class="tile tp" href="#team">
+    <div class="row"><span class="num" id="n-team"></span><span class="more mono">People →</span></div>
+    <div class="corners" id="corners" aria-hidden="true"></div>
+    <p class="legend mono" id="legend"></p>
+  </a>
+  <a class="tile tw" href="#work">
+    <div class="row"><span class="num" id="n-work"></span><span class="more mono">Works →</span></div>
+    <p class="latest"><small class="mono" id="latest-k"></small><span id="latest-t"></span></p>
+    <p class="legend mono" id="strip"></p>
+  </a>
+  <div class="tile tm"><svg class="mark arrive" viewBox="-6 -186 439 492" aria-hidden="true"><path d="M0-30H100V200H300V300H0Z"/><path class="turn" d="M0 0H300V300H200V100H0Z"/></svg></div>
+  <a class="tile tf" id="tf" href="#join"><span class="more mono" id="tf-k">Join us →</span><span class="mid" id="tf-t">Open to any field<br>and any institution</span></a>
+</div>
+
+<noscript><p style="margin:0;padding:24px var(--pad);background:#F6BC1C;color:#111;font-size:18px">The AI and Human Purpose Initiative is a cross-disciplinary research group within Stanford HAI. This page needs JavaScript to show our work, team, and events. Our events are also listed at <a href="https://luma.com/aiandpurpose">luma.com/aiandpurpose</a>.</p></noscript>
+<span class="anchor" id="work" style="--i:0"></span>
+<a class="band" href="#work" style="--i:0;--c:var(--blue);--t:var(--cream)"><span class="n">01</span><span class="t">Work</span><span class="c mono" id="c-work"></span><span class="arrow" aria-hidden="true">↓</span></a>
+<section data-s="work" style="--i:0;--c:var(--blue);--t:var(--cream);--a:var(--yellow)">
+  <div class="side"><h2 class="vh">Work: papers, posters, and talks</h2><span class="big" aria-hidden="true">01</span><p>Papers, posters, and talks.</p></div>
+  <div class="main" id="works"></div>
+</section>
+
+<span class="anchor" id="team" style="--i:1"></span>
+<a class="band" href="#team" style="--i:1;--c:var(--yellow);--t:var(--ink)"><span class="n">02</span><span class="t">Team</span><span class="c mono" id="c-team"></span><span class="arrow" aria-hidden="true">↓</span></a>
+<section data-s="team" style="--i:1;--c:var(--yellow);--t:var(--ink);--a:var(--ink)">
+  <div class="side"><h2 class="vh">Team</h2><span class="big" aria-hidden="true">02</span><p>Select a name to read about the person.</p></div>
+  <div class="main">
+    <div class="people">
+      <div>
+        <p class="key mono"><span><i class="a"></i>Advisor</span><span><i class="d"></i>Director</span><span><i></i>Lead</span></p>
+        <p class="roll" id="roll"></p>
+      </div>
+      <div class="adv" id="adv" aria-live="polite"></div>
+    </div>
+    <div class="from">
+      <div class="mono">Stanford schools our members belong to</div>
+      <div class="logos">
+        <img src="assets/logos/official/stanford-humsci.svg" alt="Stanford School of Humanities and Sciences" style="--h:27px">
+        <img src="assets/logos/official/stanford-engineering.png" alt="Stanford Engineering" style="--h:25px">
+        <img src="assets/logos/official/stanford-law.png" alt="Stanford Law School" style="--h:25px">
+        <img class="o" src="assets/logos/official/stanford-medicine.svg" alt="Stanford Medicine" style="--h:40px">
+        <img src="assets/logos/official/stanford-gse.png" alt="Stanford Graduate School of Education" style="--h:27px">
+      </div>
+      <div class="mono">Institutes and centers</div>
+      <div class="logos">
+        <img src="assets/logos/stanford-hai.svg" alt="Stanford Institute for Human-Centered AI" style="--h:36px">
+        <img src="assets/logos/official/stanford-digital-economy-lab-horizontal.svg" alt="Stanford Digital Economy Lab" style="--h:40px">
+        <img src="assets/logos/official/hoover.svg" alt="Hoover Institution" style="--h:44px">
+        <img src="assets/logos/official/fsi.png" alt="Freeman Spogli Institute for International Studies" style="--h:27px">
+        <img class="o" src="assets/logos/official/stanford-ethics-in-society.png" alt="McCoy Family Center for Ethics in Society" style="--h:62px">
+      </div>
+      <div class="mono">Other institutions</div>
+      <div class="logos">
+        <img src="assets/logos/official/mit.svg" alt="Massachusetts Institute of Technology" style="--h:38px">
+        <img src="assets/logos/official/northwestern.svg" alt="Northwestern University" style="--h:25px">
+        <img class="o" src="assets/logos/official/penn-engineering.png" alt="Penn Engineering" style="--h:54px">
+        <img src="assets/logos/official/sciences-po.svg" alt="Sciences Po" style="--h:27px">
+      </div>
+    </div>
+  </div>
+</section>
+
+<span class="anchor" id="streams" style="--i:2"></span>
+<a class="band" href="#streams" style="--i:2;--c:var(--red);--t:#fff"><span class="n">03</span><span class="t">Workstreams</span><span class="c mono" id="c-streams"></span><span class="arrow" aria-hidden="true">↓</span></a>
+<section data-s="streams" style="--i:2;--c:var(--red);--t:#fff;--a:var(--ink)">
+  <div class="side"><h2 class="vh">Workstreams</h2><span class="big" aria-hidden="true">03</span><p>What we are building this year.</p></div>
+  <div class="main" id="stream-list"></div>
+</section>
+
+<span class="anchor" id="events" style="--i:3" hidden></span>
+<a class="band" id="ev-band" href="#events" style="--i:3;--c:var(--cream);--t:var(--ink)" hidden><span class="n">04</span><span class="t">Events</span><span class="c mono" id="c-events"></span><span class="arrow" aria-hidden="true">↓</span></a>
+<section data-s="events" id="ev-sec" style="--i:3;--c:var(--cream);--t:var(--ink);--a:var(--blue)" hidden>
+  <div class="side"><h2 class="vh">Events</h2><span class="big" aria-hidden="true">04</span><p>Public talks and discussions.</p></div>
+  <div class="main">
+    <div id="ev-next"></div>
+    <div id="ev-up" class="ev-list" hidden></div>
+    <div id="ev-past" class="ev-list" hidden></div>
+    <div class="ev-sub"><p><b>Subscribe to events.</b> Get an email when we announce a new talk or discussion.</p><a class="btn" id="ev-subscribe" href="https://luma.com/aiandpurpose" target="_blank" rel="noopener">Subscribe on Luma →</a></div>
+  </div>
+</section>
+
+<span class="anchor" id="join" data-join style="--i:3"></span>
+<a class="band" data-join href="#join" style="--i:3;--c:var(--ink);--t:var(--cream)"><span class="n">04</span><span class="t">Join / Contact</span><span class="c mono">Open to any field and institution</span><span class="arrow" aria-hidden="true">↓</span></a>
+<section data-s="join" data-join style="--i:3;--c:var(--ink);--t:var(--cream);--a:var(--yellow)">
+  <div class="side"><h2 class="vh">Join and contact</h2><span class="big" aria-hidden="true">04</span><p>Ask to join, or write to us about anything else.</p></div>
+  <div class="main">
+    <p class="lead-in" id="meet"></p>
+    <p class="txt" id="join-text"></p>
+    <form class="jf" id="jf" novalidate>
+      <span class="anchor-in" id="contact"></span>
+      <fieldset><legend class="mono">What is this about?</legend><div class="chips" id="jf-about"></div></fieldset>
+      <div class="two">
+        <label><span class="mono">Name</span><input name="name" type="text" autocomplete="name" required></label>
+        <label><span class="mono">Email</span><input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label><span class="mono">Affiliation and field</span><input name="affiliation" type="text" placeholder="For example: Stanford, philosophy PhD student"></label>
+      <label><span class="mono" id="jf-msg-l"></span><textarea name="message" rows="4" required></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      <div class="send"><button class="btn" type="submit" id="join-cta"></button><p class="mono" id="jf-note" role="status"></p></div>
+    </form>
+    <p class="lead-in done" id="jf-done" hidden></p>
+  </div>
+</section>
+
+<footer class="mono"><span class="home"><img src="assets/logo-horizontal-white.svg" alt="AI and Human Purpose Initiative"><i aria-hidden="true"></i><img class="aff st" src="assets/logos/stanford.svg" alt="Stanford University"><img class="aff" src="assets/logos/stanford-hai.svg" alt="Stanford Institute for Human-Centered AI"></span><div><span>A group within Stanford HAI</span><span><a href="#contact">Contact us</a> · Started fall 2026</span></div></footer>
+
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="#work" data-s="work" style="--c:var(--blue);--t:var(--cream)"><b>01</b>Work</a>
+  <a href="#team" data-s="team" style="--c:var(--yellow);--t:var(--ink)"><b>02</b>Team</a>
+  <a href="#streams" data-s="streams" style="--c:var(--red);--t:#fff"><b>03</b>Streams</a>
+  <a href="#events" data-s="events" id="ev-tab" style="--c:var(--cream);--t:var(--ink)" hidden><b>04</b>Events</a>
+  <a href="#join" data-s="join" style="--c:var(--ink);--t:var(--cream)"><b>04</b>Join</a>
+</nav>
+
+<script src="content.js"></script>
+<script src="events.js"></script>
+<script>
+(function(){
+  var A=window.AHP,$=function(id){return document.getElementById(id)};
+  $('intro').textContent=A.intro;
+  $('n-team').textContent=A.team.length;$('n-work').textContent=A.work.length;
+  var cls=function(p){return p.title==='Director'?'director':p.role};
+  $('corners').innerHTML=A.team.map(function(p,i){return '<i class="'+cls(p)+'" style="--k:'+i+'"></i>'}).join('');
+  var cnt={advisor:0,director:0,lead:0,member:0};A.team.forEach(function(p){cnt[cls(p)]++});
+  $('legend').innerHTML='<span><i class="advisor"></i>'+cnt.advisor+' advisor</span><span><i class="director"></i>'+cnt.director+' director</span><span><i class="lead"></i>'+cnt.lead+' leads</span><span><i></i>'+cnt.member+' members</span>';
+  // Works breakdown. A paper in review counts as a paper.
+  var wc={paper:0,poster:0,talk:0};A.work.forEach(function(w){wc[w.type==='review'?'paper':w.type]++});
+  $('strip').textContent=['paper','poster','talk'].filter(function(t){return wc[t]}).map(function(t){return wc[t]+' '+t+(wc[t]>1?'s':'')}).join(' · ');
+  $('latest-k').textContent='Latest · '+(A.work[0].type==='review'?'Paper in review · '+A.work[0].by:A.work[0].label+' · '+A.work[0].venue);$('latest-t').textContent=A.work[0].title;
+  $('c-work').textContent=A.work.length+' papers, posters, and talks';
+  $('c-team').textContent=A.team.length+' people';
+  $('c-streams').textContent=A.streams.length+' this year';
+  $('works').innerHTML=A.work.map(function(w,i){
+    var inner='<span class="mono"><b>01.'+(i+1)+'</b>'+w.label+(w.year==='2026'?' <br>2026':'')+'</span><div><h3>'+w.title+'</h3><p>'+w.by+' · '+w.venue+'</p></div>';
+    return w.url?'<a class="w" href="'+w.url+'" target="_blank" rel="noopener">'+inner+'<span class="go" aria-hidden="true">↗</span></a>':'<div class="w">'+inner+'</div>';
+  }).join('');
+  var role={advisor:'Advisor',lead:'Lead',member:'Member'};
+  var adv=A.team.filter(function(p){return p.role==='advisor'})[0];
+  $('roll').innerHTML=A.team.map(function(p,i){
+    return '<button type="button" class="'+cls(p)+'" data-i="'+i+'" aria-pressed="false">'+p.name+'</button>';
+  }).join('<span class="sep" aria-hidden="true">/</span> ');
+  // One listing: the roll call. Selecting a name shows that person's profile (photo, affiliation, short bio, links). A person without a photo gets their corner shape; a missing bio, field, or link is simply left out.
+  function show(i){
+    var p=A.team[i];
+    var pic=p.photo?'<img src="'+p.photo+'" alt="Portrait of '+p.name+'">':'<span class="ph" aria-hidden="true"><i style="--k:'+i+'"></i></span>';
+    var bio=p.bio?'<p class="bio">'+p.bio+'</p>':'';
+    var pos=p.position||p.detail||'';
+    $('adv').innerHTML='<div class="top">'+pic+'<div><span class="mono">'+(p.role==='advisor'?'Faculty advisor':p.title||role[p.role])+'</span><h3>'+p.name+'</h3></div></div>'+(pos?'<p class="pos">'+pos+'</p>':'')+bio+(p.links||(p.link?[{url:p.link,label:/stanford\.edu/.test(p.link)?'Stanford profile':'Profile'}]:[])).map(function(k){return '<a class="lk" href="'+k.url+'">'+k.label+' ↗</a>'}).join('');
+    document.querySelectorAll('#roll button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.i==i)});
+  }
+  document.querySelectorAll('#roll button').forEach(function(b){
+    b.addEventListener('click',function(){show(b.dataset.i)});
+  });
+  show(0);
+  $('stream-list').innerHTML=A.streams.map(function(s,i){
+    return '<div class="s"><span class="mono">03.'+(i+1)+'</span><b>'+s[0]+'</b><span>'+s[1]+'</span></div>';
+  }).join('');
+  $('meet').textContent=A.join.lead;
+  $('join-text').textContent=A.join.text;$('join-cta').textContent=A.join.cta;
+  // One form for joining and for contact. Answers go to a Google Form (settings in content.js, join.form). Until that is filled in, the form checks its fields and sends nothing.
+  (function(){
+    var F=A.join.form,f=$('jf'),note=$('jf-note');
+    $('jf-about').innerHTML=F.about.map(function(o,i){return '<label><input type="radio" name="about" value="'+o.label+'"'+(i===0?' checked':'')+'><span>'+o.label+'</span></label>'}).join('');
+    function pick(){var v=f.elements.about.value,o=F.about.filter(function(x){return x.label===v})[0]||F.about[0];$('jf-msg-l').textContent=o.ask;$('join-cta').textContent=o.cta+' →'}
+    function choose(n){var r=f.querySelectorAll('input[name=about]');if(r[n]){r[n].checked=true;pick()}}
+    f.addEventListener('change',pick);pick();
+    // "Contact us" links open the form on the second choice; "Join us" links on the first.
+    document.querySelectorAll('a[href="#contact"]').forEach(function(a){a.addEventListener('click',function(){choose(1)})});
+    document.querySelectorAll('a[href="#join"]').forEach(function(a){a.addEventListener('click',function(){choose(0)})});
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();var ok=true;
+      ['name','email','message'].forEach(function(n){var el=f.elements[n],good=el.value.trim()!==''&&(n!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()));el.classList.toggle('bad',!good);if(!good)ok=false});
+      if(!ok){note.textContent='Please fill in your name, a valid email, and a message.';return}
+      if(f.elements.website.value){f.hidden=true;$('jf-done').hidden=false;$('jf-done').textContent=F.thanks;return} // filled only by bots
+      if(!F.googleFormId){note.textContent='The form is not connected, so nothing was sent.';return}
+      var d=new URLSearchParams();['about','name','email','affiliation','message'].forEach(function(n){if(F.entries[n])d.append(F.entries[n],f.elements[n].value)});
+      note.textContent='Sending…';
+      fetch('https://docs.google.com/forms/d/e/'+F.googleFormId+'/formResponse',{method:'POST',mode:'no-cors',body:d})
+        .then(function(){f.hidden=true;$('jf-done').hidden=false;$('jf-done').textContent=F.thanks})
+        .catch(function(){note.textContent='That did not go through. Please check your connection and try again.'});
+    });
+  })();
+  // Events come from events.js, which is edited by hand from the Luma calendar. The next event that has not ended is featured; other upcoming events and past events are listed under it. With nothing to show, the Events band and section stay hidden, Join stays 04, and the hero tile keeps the invitation to join.
+  // For testing, add ?now=2027-01-15 to the address to see the page as of another date.
+  (function(){
+    var E=window.AHP_EVENTS;if(!E||!E.events||!E.events.length)return;
+    var q=/[?&]now=([^&]+)/.exec(location.search),now=q?new Date(decodeURIComponent(q[1])):new Date();
+    var all=E.events.slice().sort(function(a,b){return new Date(a.start)-new Date(b.start)});
+    var up=all.filter(function(e){return new Date(e.end)>now}),past=all.filter(function(e){return new Date(e.end)<=now}).reverse();
+    // Tell search engines about upcoming events (read from events.js, so it stays current on its own).
+    if(up.length){var ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify(up.map(function(e){var o={'@context':'https://schema.org','@type':'Event',name:e.name,startDate:e.start,endDate:e.end,url:e.url,eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',eventStatus:'https://schema.org/EventScheduled',organizer:{'@type':'Organization',name:A.name,url:'https://aiandpurpose.org/'}};if(e.summary)o.description=e.summary;if(e.venue)o.location={'@type':'Place',name:e.venue,address:e.address||e.venue};if(e.speaker)o.performer={'@type':'Person',name:e.speaker};if(e.photo)o.image='https://aiandpurpose.org/'+e.photo;if(e.price==='Free')o.isAccessibleForFree=true;return o}));document.head.appendChild(ld)}
+    function fmt(e,o){return new Date(e.start).toLocaleDateString('en-US',Object.assign({timeZone:e.timezone||'America/Los_Angeles'},o))}
+    function clock(t,e){return new Date(t).toLocaleTimeString('en-US',{timeZone:e.timezone||'America/Los_Angeles',hour:'numeric',minute:'2-digit'})}
+    function row(e,cta){return '<a href="'+e.url+'"><span class="mono">'+fmt(e,{month:'short',day:'numeric',year:'numeric'})+'</span><b>'+e.name+'</b><span class="mono">'+cta+' ↗</span></a>'}
+    if(up.length){
+      var e=up[0],meta='';
+      if(e.speaker)meta+='<div>'+(e.photo?'<img src="'+e.photo+'" alt="Portrait of '+e.speaker+'">':'<i></i>')+'<span><small>Speaker</small><b>'+e.speaker+'</b>'+(e.speakerRole||'')+'</span></div>';
+      if(e.venue)meta+='<div><i></i><span><small>Where</small><b>'+e.venue+'</b>'+(e.address||'')+'</span></div>';
+      if(e.convener)meta+='<div class="full"><i></i><span>'+e.convener+'</span></div>';
+      $('ev-next').innerHTML='<article class="ev"><div class="date"><span class="mono">Next event</span><div><span class="mo">'+fmt(e,{weekday:'long'})+'<br>'+fmt(e,{month:'long'})+'</span><b>'+fmt(e,{day:'numeric'})+'</b></div><span class="mono">'+clock(e.start,e)+' to '+clock(e.end,e)+' Pacific</span></div>'+
+        '<div class="body">'+(e.series?'<span class="mono">'+e.series+'</span>':'')+'<h3>'+e.name+'</h3>'+(e.summary?'<p class="sum">'+e.summary+'</p>':'')+(meta?'<div class="meta">'+meta+'</div>':'')+
+        '<div class="act"><a class="go" href="'+e.url+'">Register on Luma →</a>'+(e.price?'<span class="mono">'+e.price+'</span>':'')+'</div></div></article>';
+      $('tf').href='#events';$('tf').classList.add('has-ev');if(e.photo)$('tf').classList.add('has-pic');$('tf').innerHTML='<span class="ev-d"><span class="more mono">Next event →</span><span><b>'+fmt(e,{month:'short',day:'numeric'})+'</b><small class="mono">'+fmt(e,{weekday:'long'})+' · '+clock(e.start,e)+' Pacific</small></span></span>'+
+        '<span class="ev-b">'+(e.series?'<span class="k mono">'+e.series+'</span>':'<span></span>')+'<span class="ti">'+e.name+'</span>'+(e.speaker?'<span class="sp"><b>'+e.speaker+'</b>'+(e.speakerRole?' · '+e.speakerRole:'')+'</span>':'')+'</span>'+(e.photo?'<img class="ev-p" src="'+e.photo+'" alt="">':'');
+    }
+    if(up.length>1){$('ev-up').innerHTML='<div class="mono">More upcoming events</div>'+up.slice(1).map(function(e){return row(e,'Register')}).join('');$('ev-up').hidden=false}
+    if(past.length){$('ev-past').innerHTML='<div class="mono">Past events</div>'+past.map(function(e){return row(e,'Details')}).join('');$('ev-past').hidden=false}
+    // Events get their own band and section, numbered 04; Join moves to 05.
+    ['events','ev-band','ev-sec','ev-tab'].forEach(function(id){$(id).hidden=false});
+    document.documentElement.style.setProperty('--n',5);document.documentElement.classList.add('five');
+    document.querySelectorAll('[data-join]').forEach(function(x){x.style.setProperty('--i',4)});
+    document.querySelectorAll('.band[data-join] .n,section[data-join] .big,#tabs a[data-s=join] b').forEach(function(x){x.textContent='05'});
+    $('c-events').textContent=up.length?'Next: '+fmt(up[0],{month:'long',day:'numeric'}):past.length+' past';
+  })();
+  // Phone tab bar: mark the section in view.
+  if('IntersectionObserver' in window){
+    var tabs=document.querySelectorAll('#tabs a');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)tabs.forEach(function(t){var on=t.dataset.s===e.target.dataset.s;t.classList.toggle('on',on);if(on)t.setAttribute('aria-current','true');else t.removeAttribute('aria-current')})})},{rootMargin:'-45% 0px -45% 0px'});
+    document.querySelectorAll('section[data-s]').forEach(function(x){io.observe(x)});
+  }
+})();
+</script>
+</body>
+</html>
